@@ -1,40 +1,40 @@
 {
   "state": "partial",
-  "startedAt": "2026-12-04T22:18:15.519Z",
-  "completedAt": "2026-12-04T22:51:39.935Z",
-  "dataAsOf": "2026-12-04T22:51:39.935Z",
-  "durationSeconds": 2005,
+  "startedAt": "2026-12-05T22:08:30.470Z",
+  "completedAt": "2026-12-05T22:35:52.968Z",
+  "dataAsOf": "2026-12-05T22:35:52.968Z",
+  "durationSeconds": 1643,
   "coverage": {
     "catalogCards": 605,
     "checkedPsa8": 477,
     "pricedPsa8": 467,
     "publicNoSalesPsa8": 10,
     "pendingPsa8": 128,
-    "updatedThisRun": 1440
+    "updatedThisRun": 1444
   },
   "runCoverage": {
     "total": 1815,
     "selected": 1815,
     "attempted": 1815,
-    "confirmed": 1440,
-    "failed": 305,
+    "confirmed": 1444,
+    "failed": 294,
     "unattempted": 0
   },
   "byGrade": {
     "8": {
-      "confirmed": 433,
-      "failed": 172
+      "confirmed": 437,
+      "failed": 168
     },
     "9": {
-      "confirmed": 533,
-      "failed": 72
+      "confirmed": 539,
+      "failed": 66
     },
     "10": {
-      "confirmed": 544,
-      "failed": 61
+      "confirmed": 545,
+      "failed": 60
     }
   },
   "linkedCards": 551,
   "stopReason": "",
-  "message": "PSA10・9・8：今回 1440/1815件確認。URL照合と価格確認は別です。"
+  "message": "PSA10・9・8：今回 1444/1815件確認。URL照合と価格確認は別です。"
 }
