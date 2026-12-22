@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "asOf": "2026-12-20T20:46:47.186Z",
+  "asOf": "2026-12-22T22:28:09.796Z",
   "notice": "日本語版AR・CHR一覧。未確認の商品も表示します。価格は各PSAグレードで確認できた成約履歴のみ。",
   "products": [
     {
@@ -98,10 +98,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ae7fddc3-ef69-4d0c-9ed7-f3fea8f89c11/external",
-      "provenance": "ALT公開商品ページ／2026-12-17T19:30:48.212Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:30.307Z確認",
       "catalogId": "jp-m6-078",
       "checkState": "verified",
-      "checkedAt": "2026-12-17T19:30:48.212Z",
+      "checkedAt": "2026-12-22T20:40:30.307Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117542729945",
@@ -135,10 +135,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ae7fddc3-ef69-4d0c-9ed7-f3fea8f89c11/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:00:54.806Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:28.378Z確認",
       "catalogId": "jp-m6-078",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:00:54.806Z",
+      "checkedAt": "2026-12-22T20:40:28.378Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/336893739265",
@@ -248,10 +248,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/b8ae2d72-fc2e-451b-9f66-86c9b10b2900/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:17.111Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:49.680Z確認",
       "catalogId": "jp-m6-080",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:17.111Z",
+      "checkedAt": "2026-12-22T20:40:49.680Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/940055139427",
@@ -285,10 +285,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/b8ae2d72-fc2e-451b-9f66-86c9b10b2900/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:15.117Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:47.657Z確認",
       "catalogId": "jp-m6-080",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:15.117Z",
+      "checkedAt": "2026-12-22T20:40:47.657Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307278427137",
@@ -402,11 +402,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/b8ae2d72-fc2e-451b-9f66-86c9b10b2900/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:12.944Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:45.694Z確認",
       "catalogId": "jp-m6-080",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:12.944Z",
+      "checkedAt": "2026-12-22T20:40:45.694Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900153175907",
+          "date": "2026-12-20",
+          "price": 78,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/307321289128",
           "date": "2026-12-18",
@@ -859,10 +867,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/fc7b85e9-c5fe-4c4e-a8a3-91d9f40e581c/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:13.910Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:45.361Z確認",
       "catalogId": "jp-m6-082",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:13.910Z",
+      "checkedAt": "2026-12-22T20:40:45.361Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117515411190",
@@ -968,10 +976,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/b5ac4bba-d773-4a8f-aae6-8babbbabba37/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:26.440Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:59.867Z確認",
       "catalogId": "jp-m6-084",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:26.440Z",
+      "checkedAt": "2026-12-22T20:40:59.867Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117517772458",
@@ -1005,10 +1013,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/b5ac4bba-d773-4a8f-aae6-8babbbabba37/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:26.008Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:58.205Z確認",
       "catalogId": "jp-m6-084",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:26.008Z",
+      "checkedAt": "2026-12-22T20:40:58.205Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/206778182719",
@@ -1390,10 +1398,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/6e06db1a-8eae-494a-98bb-049b715b2129/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:50.322Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:24.578Z確認",
       "catalogId": "jp-m6-087",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:50.322Z",
+      "checkedAt": "2026-12-22T20:41:24.578Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307302124844",
@@ -1447,10 +1455,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/3ec8eb42-073e-4949-a39e-f1f85a024206/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:41.497Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:14.802Z確認",
       "catalogId": "jp-m6-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:41.497Z",
+      "checkedAt": "2026-12-22T20:41:14.802Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307278530103",
@@ -1476,10 +1484,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/3ec8eb42-073e-4949-a39e-f1f85a024206/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:41.407Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:14.699Z確認",
       "catalogId": "jp-m6-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:41.407Z",
+      "checkedAt": "2026-12-22T20:41:14.699Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307311036133",
@@ -1521,10 +1529,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/3ec8eb42-073e-4949-a39e-f1f85a024206/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:40.254Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:14.482Z確認",
       "catalogId": "jp-m6-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:40.254Z",
+      "checkedAt": "2026-12-22T20:41:14.482Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117551150025",
@@ -1810,10 +1818,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/04fc353e-4a32-4f49-b3ab-3385e184f0fa/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:54.379Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:28.486Z確認",
       "catalogId": "jp-m5-082",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:54.379Z",
+      "checkedAt": "2026-12-22T20:41:28.486Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/298588071592",
@@ -1839,10 +1847,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/04fc353e-4a32-4f49-b3ab-3385e184f0fa/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:53.934Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:27.919Z確認",
       "catalogId": "jp-m5-082",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:53.934Z",
+      "checkedAt": "2026-12-22T20:41:27.919Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900121639738",
@@ -1972,11 +1980,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/9e2bed1c-42dc-49d0-be0c-7ef4a7fe4278/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:54.280Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:28.360Z確認",
       "catalogId": "jp-m5-083",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:54.280Z",
+      "checkedAt": "2026-12-22T20:41:28.360Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/307328413736",
+          "date": "2026-12-20",
+          "price": 14,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117564415503",
+          "date": "2026-12-20",
+          "price": 11,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117564415694",
+          "date": "2026-12-20",
+          "price": 11,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307328413726",
+          "date": "2026-12-20",
+          "price": 11,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/307288812170",
           "date": "2026-11-26",
@@ -2001,11 +2041,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/9e2bed1c-42dc-49d0-be0c-7ef4a7fe4278/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:54.145Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:28.262Z確認",
       "catalogId": "jp-m5-083",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:54.145Z",
+      "checkedAt": "2026-12-22T20:41:28.262Z",
       "sales": [
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/8c8d8a2f-888d-468e-99f2-3fbe3c717316",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/d69c4159-3a3b-4f1b-8f27-d070ef1e1e7c",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/3ecab810-046b-4908-943d-fcbebae63623",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/c1931cf5-f04b-46bd-9d84-f912312eebd3",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/117557968280",
           "date": "2026-12-13",
@@ -2190,11 +2262,35 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/9e2bed1c-42dc-49d0-be0c-7ef4a7fe4278/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:52.863Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:27.835Z確認",
       "catalogId": "jp-m5-083",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:52.863Z",
+      "checkedAt": "2026-12-22T20:41:27.835Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/307331389989",
+          "date": "2026-12-21",
+          "price": 24,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/900164804111",
+          "date": "2026-12-20",
+          "price": 24,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117566239696",
+          "date": "2026-12-20",
+          "price": 20,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/117564436664",
           "date": "2026-12-18",
@@ -2779,11 +2875,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/09c916c8-c277-4a2a-b066-c92e5c18a864/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:54.162Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:28.115Z確認",
       "catalogId": "jp-m5-084",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:54.162Z",
+      "checkedAt": "2026-12-22T20:41:28.115Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900160716510",
+          "date": "2026-12-20",
+          "price": 11,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307328413958",
+          "date": "2026-12-20",
+          "price": 11,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/117439335094",
           "date": "2026-10-11",
@@ -2840,11 +2952,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/09c916c8-c277-4a2a-b066-c92e5c18a864/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:54.078Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:28.003Z確認",
       "catalogId": "jp-m5-084",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:54.078Z",
+      "checkedAt": "2026-12-22T20:41:28.003Z",
       "sales": [
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/b2473af9-ac91-4ed4-a9fb-5a8e39d83067",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/0a2e9be0-ce48-4973-a906-01a104dd281c",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/48d84562-545b-44ee-b0b6-737e1ab6bd82",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/157e301e-ac79-4fd1-a329-431fba17e76f",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/117562083281",
           "date": "2026-12-16",
@@ -3277,11 +3421,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/09c916c8-c277-4a2a-b066-c92e5c18a864/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:01:53.901Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:27.844Z確認",
       "catalogId": "jp-m5-084",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:01:53.901Z",
+      "checkedAt": "2026-12-22T20:41:27.844Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900169037466",
+          "date": "2026-12-21",
+          "price": 35,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/900177299557",
           "date": "2026-12-20",
@@ -3289,6 +3441,22 @@
           "currency": "USD",
           "source": "eBay",
           "type": "即決"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307344323638",
+          "date": "2026-12-20",
+          "price": 34,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117567095843",
+          "date": "2026-12-20",
+          "price": 24,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
         },
         {
           "id": "https://www.ebay.com/itm/117564444123",
@@ -5010,10 +5178,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/e10a59d7-17c0-4d65-af01-4f48e689c969/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:08.169Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:43.126Z確認",
       "catalogId": "jp-m5-085",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:08.169Z",
+      "checkedAt": "2026-12-22T20:41:43.126Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/298660451853",
@@ -5047,11 +5215,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/e10a59d7-17c0-4d65-af01-4f48e689c969/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:07.378Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:43.058Z確認",
       "catalogId": "jp-m5-085",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:07.378Z",
+      "checkedAt": "2026-12-22T20:41:43.058Z",
       "sales": [
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/e878e7fc-6591-4fb3-a746-01dc25cd1dab",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/71187e43-d2df-4024-8bf9-f93dfe75475e",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/117557967911",
           "date": "2026-12-13",
@@ -5156,15 +5340,39 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/e10a59d7-17c0-4d65-af01-4f48e689c969/external",
-      "provenance": "ALT公開商品ページ／2026-12-16T22:30:46.913Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:42.936Z確認",
       "catalogId": "jp-m5-085",
       "checkState": "verified",
-      "checkedAt": "2026-12-16T22:30:46.913Z",
+      "checkedAt": "2026-12-22T20:41:42.936Z",
       "sales": [
         {
+          "id": "https://www.fanaticscollect.com/buy-now/644979bc-efcd-4643-b281-563c84398d8c",
+          "date": "2026-12-21",
+          "price": 25,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/377738051313",
+          "date": "2026-12-21",
+          "price": 17,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
           "id": "https://www.ebay.com/itm/336933852984",
-          "date": "2026-12-09",
-          "price": 35,
+          "date": "2026-12-17",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/880195476487",
+          "date": "2026-12-16",
+          "price": 29,
           "currency": "USD",
           "source": "eBay",
           "type": "ベストオファー"
@@ -5489,10 +5697,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0238db42-6951-4793-bb18-87b0e0e45dd5/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:08.060Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:42.343Z確認",
       "catalogId": "jp-m5-086",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:08.060Z",
+      "checkedAt": "2026-12-22T20:41:42.343Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307299909106",
@@ -5518,10 +5726,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0238db42-6951-4793-bb18-87b0e0e45dd5/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:07.314Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:42.239Z確認",
       "catalogId": "jp-m5-086",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:07.314Z",
+      "checkedAt": "2026-12-22T20:41:42.239Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307299909084",
@@ -5579,10 +5787,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0238db42-6951-4793-bb18-87b0e0e45dd5/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:06.955Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:42.008Z確認",
       "catalogId": "jp-m5-086",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:06.955Z",
+      "checkedAt": "2026-12-22T20:41:42.008Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900121634199",
@@ -5728,10 +5936,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0d9b1aa7-affe-4ea4-a082-7dafdf755f24/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:07.873Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:42.024Z確認",
       "catalogId": "jp-m5-087",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:07.873Z",
+      "checkedAt": "2026-12-22T20:41:42.024Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117542659514",
@@ -5805,10 +6013,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0d9b1aa7-affe-4ea4-a082-7dafdf755f24/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:07.764Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:41.934Z確認",
       "catalogId": "jp-m5-087",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:07.764Z",
+      "checkedAt": "2026-12-22T20:41:41.934Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900150565072",
@@ -6330,11 +6538,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0d9b1aa7-affe-4ea4-a082-7dafdf755f24/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:07.642Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:41.791Z確認",
       "catalogId": "jp-m5-087",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:07.642Z",
+      "checkedAt": "2026-12-22T20:41:41.791Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/117568372743",
+          "date": "2026-12-21",
+          "price": 37,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307334062141",
+          "date": "2026-12-21",
+          "price": 37,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117576740186",
+          "date": "2026-12-21",
+          "price": 20,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/960319209189",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/307330105103",
           "date": "2026-12-19",
@@ -8903,10 +9143,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/160b3d5d-cbb8-4ea2-8e35-d122b5dce2e9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:15.125Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:49.091Z確認",
       "catalogId": "jp-m5-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:15.125Z",
+      "checkedAt": "2026-12-22T20:41:49.091Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/298620067715",
@@ -8940,10 +9180,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/160b3d5d-cbb8-4ea2-8e35-d122b5dce2e9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:13.100Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:48.435Z確認",
       "catalogId": "jp-m5-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:13.100Z",
+      "checkedAt": "2026-12-22T20:41:48.435Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307171308889",
@@ -8993,10 +9233,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/160b3d5d-cbb8-4ea2-8e35-d122b5dce2e9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:11.094Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:46.364Z確認",
       "catalogId": "jp-m5-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:11.094Z",
+      "checkedAt": "2026-12-22T20:41:46.364Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/860231286386",
@@ -9334,10 +9574,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/eede8438-2a75-44bf-b73e-7d27c30e04b3/external",
-      "provenance": "ALT公開商品ページ／2026-12-19T19:01:16.328Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:49.009Z確認",
       "catalogId": "jp-m5-089",
       "checkState": "verified",
-      "checkedAt": "2026-12-19T19:01:16.328Z",
+      "checkedAt": "2026-12-22T20:41:49.009Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117389460726",
@@ -9363,10 +9603,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/eede8438-2a75-44bf-b73e-7d27c30e04b3/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:13.168Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:46.997Z確認",
       "catalogId": "jp-m5-089",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:13.168Z",
+      "checkedAt": "2026-12-22T20:41:46.997Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/237183887363",
@@ -9392,10 +9632,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/eede8438-2a75-44bf-b73e-7d27c30e04b3/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:11.180Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:46.073Z確認",
       "catalogId": "jp-m5-089",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:11.180Z",
+      "checkedAt": "2026-12-22T20:41:46.073Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117560381262",
@@ -9553,10 +9793,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/b73a2f08-e190-4b2f-927e-2bb4cacf7f21/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:11.060Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:46.373Z確認",
       "catalogId": "jp-m5-090",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:11.060Z",
+      "checkedAt": "2026-12-22T20:41:46.373Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117430806126",
@@ -9598,10 +9838,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/b73a2f08-e190-4b2f-927e-2bb4cacf7f21/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:09.981Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:46.203Z確認",
       "catalogId": "jp-m5-090",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:09.981Z",
+      "checkedAt": "2026-12-22T20:41:46.203Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117560381379",
@@ -9727,10 +9967,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/1677c882-a6f7-4750-9e22-2ab72c7e833f/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:24.524Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:00.417Z確認",
       "catalogId": "jp-m5-091",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:24.524Z",
+      "checkedAt": "2026-12-22T20:42:00.417Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117348292609",
@@ -9756,11 +9996,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/1677c882-a6f7-4750-9e22-2ab72c7e833f/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:23.810Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:59.599Z確認",
       "catalogId": "jp-m5-091",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:23.810Z",
+      "checkedAt": "2026-12-22T20:41:59.599Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/117531139366",
+          "date": "2026-12-20",
+          "price": 40,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/117540572544",
           "date": "2026-12-02",
@@ -9933,10 +10181,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/79cc7e54-9689-4a27-b141-b1d07da3a99b/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:24.646Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:00.094Z確認",
       "catalogId": "jp-m5-092",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:24.646Z",
+      "checkedAt": "2026-12-22T20:42:00.094Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307115290287",
@@ -10103,10 +10351,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0c87fd96-b16b-4e79-8a28-d9baca31f4c8/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:24.490Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:59.926Z確認",
       "catalogId": "jp-m5-093",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:24.490Z",
+      "checkedAt": "2026-12-22T20:41:59.926Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117419353657",
@@ -10140,10 +10388,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0c87fd96-b16b-4e79-8a28-d9baca31f4c8/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:24.415Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:59.841Z確認",
       "catalogId": "jp-m5-093",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:24.415Z",
+      "checkedAt": "2026-12-22T20:41:59.841Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900118848520",
@@ -10217,10 +10465,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0c87fd96-b16b-4e79-8a28-d9baca31f4c8/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:24.270Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:41:59.549Z確認",
       "catalogId": "jp-m5-093",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:24.270Z",
+      "checkedAt": "2026-12-22T20:41:59.549Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307329712242",
@@ -10438,10 +10686,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/13cfcbc6-6574-4b6f-835f-85470c260e38/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:38.132Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:14.227Z確認",
       "catalogId": "jp-m4-084",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:38.132Z",
+      "checkedAt": "2026-12-22T20:42:14.227Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307128845410",
@@ -10475,10 +10723,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/13cfcbc6-6574-4b6f-835f-85470c260e38/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:37.556Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:14.154Z確認",
       "catalogId": "jp-m4-084",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:37.556Z",
+      "checkedAt": "2026-12-22T20:42:14.154Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900084165961",
@@ -10584,11 +10832,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/13cfcbc6-6574-4b6f-835f-85470c260e38/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:37.216Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:13.194Z確認",
       "catalogId": "jp-m4-084",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:37.216Z",
+      "checkedAt": "2026-12-22T20:42:13.194Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/117567352137",
+          "date": "2026-12-20",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117574461860",
+          "date": "2026-12-20",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
         {
           "id": "https://www.ebay.com/itm/366869450787",
           "date": "2026-12-19",
@@ -10933,10 +11197,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ea10dc86-d02e-4c88-9564-9ac2cbf1c4e9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:38.009Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:14.009Z確認",
       "catalogId": "jp-m4-085",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:38.009Z",
+      "checkedAt": "2026-12-22T20:42:14.009Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/298568363419",
@@ -10962,11 +11226,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ea10dc86-d02e-4c88-9564-9ac2cbf1c4e9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:37.693Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:13.910Z確認",
       "catalogId": "jp-m4-085",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:37.693Z",
+      "checkedAt": "2026-12-22T20:42:13.910Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/287795195852",
+          "date": "2026-12-20",
+          "price": 6,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/147706181248",
           "date": "2026-12-15",
@@ -11039,10 +11311,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ea10dc86-d02e-4c88-9564-9ac2cbf1c4e9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:37.186Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:13.467Z確認",
       "catalogId": "jp-m4-085",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:37.186Z",
+      "checkedAt": "2026-12-22T20:42:13.467Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/366869452142",
@@ -12116,10 +12388,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/393d534a-9b61-458c-97b4-65e4f7b39779/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:37.424Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:13.729Z確認",
       "catalogId": "jp-m4-086",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:37.424Z",
+      "checkedAt": "2026-12-22T20:42:13.729Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/298591726964",
@@ -12153,11 +12425,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/393d534a-9b61-458c-97b4-65e4f7b39779/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:37.338Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:13.630Z確認",
       "catalogId": "jp-m4-086",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:37.338Z",
+      "checkedAt": "2026-12-22T20:42:13.630Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/960319278371",
+          "date": "2026-12-21",
+          "price": 6,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/900147672910",
           "date": "2026-12-13",
@@ -12398,11 +12678,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/393d534a-9b61-458c-97b4-65e4f7b39779/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:37.239Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:13.397Z確認",
       "catalogId": "jp-m4-086",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:37.239Z",
+      "checkedAt": "2026-12-22T20:42:13.397Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/307337791721",
+          "date": "2026-12-21",
+          "price": 20,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/137995916442",
+          "date": "2026-12-20",
+          "price": 43,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117575374783",
+          "date": "2026-12-20",
+          "price": 31,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117575372994",
+          "date": "2026-12-20",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/366869453242",
           "date": "2026-12-19",
@@ -13651,10 +13963,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0f1f31c7-769c-4693-ab74-69360c42e5eb/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:42.104Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:18.839Z確認",
       "catalogId": "jp-m4-087",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:42.104Z",
+      "checkedAt": "2026-12-22T20:42:18.839Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307178522819",
@@ -13765,11 +14077,35 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0f1f31c7-769c-4693-ab74-69360c42e5eb/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:40.686Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:17.410Z確認",
       "catalogId": "jp-m4-087",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:40.686Z",
+      "checkedAt": "2026-12-22T20:42:17.410Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/801062768528",
+          "date": "2026-12-21",
+          "price": 26,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/960319279612",
+          "date": "2026-12-21",
+          "price": 9,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/137995916434",
+          "date": "2026-12-20",
+          "price": 38,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/366869454210",
           "date": "2026-12-19",
@@ -14602,11 +14938,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/dbcd6fdf-6f2e-4eb1-86f8-bcb2cd3ea81d/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:41.995Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:18.726Z確認",
       "catalogId": "jp-m4-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:41.995Z",
+      "checkedAt": "2026-12-22T20:42:18.726Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/117564415489",
+          "date": "2026-12-20",
+          "price": 13,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307328413765",
+          "date": "2026-12-20",
+          "price": 11,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/306999840897",
           "date": "2026-06-21",
@@ -14631,11 +14983,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/dbcd6fdf-6f2e-4eb1-86f8-bcb2cd3ea81d/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:41.904Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:18.475Z確認",
       "catalogId": "jp-m4-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:41.904Z",
+      "checkedAt": "2026-12-22T20:42:18.475Z",
       "sales": [
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/e104561d-cd93-4f39-8b47-a26cbc64b9f1",
+          "date": "2026-12-21",
+          "price": 18,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/bc876d6e-5b51-4623-a799-faad4622db61",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/439793d8-93ac-4632-bb53-760f541ad152",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.pwccmarketplace.com/items/6992242",
+          "date": "2026-12-20",
+          "price": 20,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "オークション"
+        },
         {
           "id": "https://www.pwccmarketplace.com/items/6992241",
           "date": "2026-12-13",
@@ -14924,11 +15308,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/dbcd6fdf-6f2e-4eb1-86f8-bcb2cd3ea81d/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:40.405Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:17.370Z確認",
       "catalogId": "jp-m4-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:40.405Z",
+      "checkedAt": "2026-12-22T20:42:17.370Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/307334096028",
+          "date": "2026-12-21",
+          "price": 35,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117567559764",
+          "date": "2026-12-21",
+          "price": 32,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117564441233",
+          "date": "2026-12-20",
+          "price": 45,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307332593047",
+          "date": "2026-12-20",
+          "price": 35,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/227646826200",
           "date": "2026-12-19",
@@ -16345,10 +16761,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2199e308-5778-4dd3-afd1-3c32656663de",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:41.793Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:18.607Z確認",
       "catalogId": "jp-m4-089",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:41.793Z",
+      "checkedAt": "2026-12-22T20:42:18.607Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117277579483",
@@ -16382,11 +16798,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2199e308-5778-4dd3-afd1-3c32656663de",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:41.706Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:18.525Z確認",
       "catalogId": "jp-m4-089",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:41.706Z",
+      "checkedAt": "2026-12-22T20:42:18.525Z",
       "sales": [
+        {
+          "id": "https://www.pwccmarketplace.com/items/6992266",
+          "date": "2026-12-20",
+          "price": 19,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "オークション"
+        },
         {
           "id": "https://www.pwccmarketplace.com/items/6992265",
           "date": "2026-12-13",
@@ -16587,11 +17011,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2199e308-5778-4dd3-afd1-3c32656663de",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:41.584Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:18.387Z確認",
       "catalogId": "jp-m4-089",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:41.584Z",
+      "checkedAt": "2026-12-22T20:42:18.387Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/117569943579",
+          "date": "2026-12-22",
+          "price": 35,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.cardhobby.com/",
+          "date": "2026-12-22",
+          "price": 27,
+          "currency": "USD",
+          "source": "CardHobby",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/a07be94f-25f2-4e84-9ad0-4edf4c6cc9ab",
+          "date": "2026-12-22",
+          "price": 19,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/900186114632",
+          "date": "2026-12-21",
+          "price": 29,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/366869447684",
           "date": "2026-12-19",
@@ -18244,10 +18700,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/43a0a421-2813-4539-bcda-246418e27cc8/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:45.482Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:22.098Z確認",
       "catalogId": "jp-m4-090",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:45.482Z",
+      "checkedAt": "2026-12-22T20:42:22.098Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117488716969",
@@ -18289,10 +18745,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/43a0a421-2813-4539-bcda-246418e27cc8/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:44.951Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:21.770Z確認",
       "catalogId": "jp-m4-090",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:44.951Z",
+      "checkedAt": "2026-12-22T20:42:21.770Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900160552299",
@@ -18446,10 +18902,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/a7820208-1897-4dc1-a74f-9135018e70c7/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:45.372Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:22.769Z確認",
       "catalogId": "jp-m4-091",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:45.372Z",
+      "checkedAt": "2026-12-22T20:42:22.769Z",
       "sales": [
         {
           "id": "https://www.cardhobby.com/",
@@ -18483,10 +18939,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/a7820208-1897-4dc1-a74f-9135018e70c7/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:45.304Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:22.666Z確認",
       "catalogId": "jp-m4-091",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:45.304Z",
+      "checkedAt": "2026-12-22T20:42:22.666Z",
       "sales": [
         {
           "id": "https://www.fanaticscollect.com/buy-now/e51fb339-5005-461a-b80e-274c3542911e",
@@ -18520,11 +18976,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/a7820208-1897-4dc1-a74f-9135018e70c7/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:44.905Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:22.151Z確認",
       "catalogId": "jp-m4-091",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:44.905Z",
+      "checkedAt": "2026-12-22T20:42:22.151Z",
       "sales": [
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/7314ea9f-4864-43ab-b8fd-3ba58b0184ee",
+          "date": "2026-12-21",
+          "price": 40,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307334191601",
+          "date": "2026-12-20",
+          "price": 28,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/940044610777",
           "date": "2026-12-15",
@@ -19061,10 +19533,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/917acc54-a155-46ce-9a25-fc2540e568a7/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:45.125Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:22.433Z確認",
       "catalogId": "jp-m4-092",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:45.125Z",
+      "checkedAt": "2026-12-22T20:42:22.433Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/298468026327",
@@ -19090,10 +19562,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/917acc54-a155-46ce-9a25-fc2540e568a7/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:45.048Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:22.336Z確認",
       "catalogId": "jp-m4-092",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:45.048Z",
+      "checkedAt": "2026-12-22T20:42:22.336Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307284923774",
@@ -19135,11 +19607,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/917acc54-a155-46ce-9a25-fc2540e568a7/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:44.868Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:22.221Z確認",
       "catalogId": "jp-m4-092",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:44.868Z",
+      "checkedAt": "2026-12-22T20:42:22.221Z",
       "sales": [
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/b016aac4-c610-483a-ae00-03ce70ba3536",
+          "date": "2026-12-20",
+          "price": 25,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/366869450077",
           "date": "2026-12-19",
@@ -19356,10 +19836,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2e0283bf-08c4-493b-9b4b-fa4e8c9d8528/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:59.040Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:36.655Z確認",
       "catalogId": "jp-m4-093",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:59.040Z",
+      "checkedAt": "2026-12-22T20:42:36.655Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307190559956",
@@ -19401,10 +19881,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2e0283bf-08c4-493b-9b4b-fa4e8c9d8528/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:58.666Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:36.352Z確認",
       "catalogId": "jp-m4-093",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:58.666Z",
+      "checkedAt": "2026-12-22T20:42:36.352Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117333404951",
@@ -19438,10 +19918,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2e0283bf-08c4-493b-9b4b-fa4e8c9d8528/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:58.443Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:35.233Z確認",
       "catalogId": "jp-m4-093",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:58.443Z",
+      "checkedAt": "2026-12-22T20:42:35.233Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900179476189",
@@ -19891,10 +20371,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/6c6f1cfa-5d27-4e0e-bfa0-7da3b0c57d3a/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:58.889Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:36.506Z確認",
       "catalogId": "jp-m4-094",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:58.889Z",
+      "checkedAt": "2026-12-22T20:42:36.506Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307222102728",
@@ -19928,10 +20408,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/6c6f1cfa-5d27-4e0e-bfa0-7da3b0c57d3a/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:58.821Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:36.144Z確認",
       "catalogId": "jp-m4-094",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:58.821Z",
+      "checkedAt": "2026-12-22T20:42:36.144Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/366846148663",
@@ -20029,11 +20509,35 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/6c6f1cfa-5d27-4e0e-bfa0-7da3b0c57d3a/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:58.270Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:35.819Z確認",
       "catalogId": "jp-m4-094",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:58.270Z",
+      "checkedAt": "2026-12-22T20:42:35.819Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900178297792",
+          "date": "2026-12-20",
+          "price": 25,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
+        {
+          "id": "https://www.ebay.com/itm/407446315434",
+          "date": "2026-12-20",
+          "price": 20,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/128222128548",
+          "date": "2026-12-20",
+          "price": 20,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/366869449100",
           "date": "2026-12-19",
@@ -20362,10 +20866,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ea0f8181-f3be-4e4b-b577-e57263093e35/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:58.674Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:36.311Z確認",
       "catalogId": "jp-m4-095",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:58.674Z",
+      "checkedAt": "2026-12-22T20:42:36.311Z",
       "sales": [
         {
           "id": "https://www.fanaticscollect.com/buy-now/a6ab4dce-6fda-48cb-8080-f7f89cc73147",
@@ -20415,10 +20919,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ea0f8181-f3be-4e4b-b577-e57263093e35/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:58.534Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:36.211Z確認",
       "catalogId": "jp-m4-095",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:58.534Z",
+      "checkedAt": "2026-12-22T20:42:36.211Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/137983078115",
@@ -20484,10 +20988,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ea0f8181-f3be-4e4b-b577-e57263093e35/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:02:57.467Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:36.005Z確認",
       "catalogId": "jp-m4-095",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:02:57.467Z",
+      "checkedAt": "2026-12-22T20:42:36.005Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/137971258851",
@@ -20713,10 +21217,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/5f5091ed-984f-419f-b285-c3bbec6277df/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:02.625Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:40.524Z確認",
       "catalogId": "jp-m3-081",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:02.625Z",
+      "checkedAt": "2026-12-22T20:42:40.524Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117429031616",
@@ -20819,11 +21323,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/5f5091ed-984f-419f-b285-c3bbec6277df/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:01.976Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:39.996Z確認",
       "catalogId": "jp-m3-081",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:01.976Z",
+      "checkedAt": "2026-12-22T20:42:39.996Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900166819507",
+          "date": "2026-12-21",
+          "price": 20,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307332580696",
+          "date": "2026-12-20",
+          "price": 19,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117563723150",
+          "date": "2026-12-20",
+          "price": 19,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/227660655749",
+          "date": "2026-12-20",
+          "price": 13,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/307329581068",
           "date": "2026-12-19",
@@ -21160,10 +21696,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/373318d7-2a45-402e-a55f-dcb7266f5d5e/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:02.439Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:40.307Z確認",
       "catalogId": "jp-m3-082",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:02.439Z",
+      "checkedAt": "2026-12-22T20:42:40.307Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307317935621",
@@ -21221,10 +21757,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/373318d7-2a45-402e-a55f-dcb7266f5d5e/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:02.343Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:40.215Z確認",
       "catalogId": "jp-m3-082",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:02.343Z",
+      "checkedAt": "2026-12-22T20:42:40.215Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/128093325652",
@@ -21354,11 +21890,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/373318d7-2a45-402e-a55f-dcb7266f5d5e/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:01.466Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:39.901Z確認",
       "catalogId": "jp-m3-082",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:01.466Z",
+      "checkedAt": "2026-12-22T20:42:39.901Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900175578538",
+          "date": "2026-12-21",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
         {
           "id": "https://www.ebay.com/itm/900160450410",
           "date": "2026-12-18",
@@ -22503,10 +23047,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/b46cd4f8-f3c9-4c15-9359-bdb0c2c55ea9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:02.203Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:40.048Z確認",
       "catalogId": "jp-m3-083",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:02.203Z",
+      "checkedAt": "2026-12-22T20:42:40.048Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/880177928919",
@@ -22556,10 +23100,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/b46cd4f8-f3c9-4c15-9359-bdb0c2c55ea9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:02.083Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:39.935Z確認",
       "catalogId": "jp-m3-083",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:02.083Z",
+      "checkedAt": "2026-12-22T20:42:39.935Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/377554478759",
@@ -22617,11 +23161,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/b46cd4f8-f3c9-4c15-9359-bdb0c2c55ea9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:01.810Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:39.641Z確認",
       "catalogId": "jp-m3-083",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:01.810Z",
+      "checkedAt": "2026-12-22T20:42:39.641Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/257818214295",
+          "date": "2026-12-21",
+          "price": 25,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
+        {
+          "id": "https://www.ebay.com/itm/138017592088",
+          "date": "2026-12-20",
+          "price": 20,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/117554018988",
           "date": "2026-12-10",
@@ -22942,10 +23502,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/bf66f20a-d4d5-48b3-9e0e-d69cef9afd5d/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:05.791Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:44.745Z確認",
       "catalogId": "jp-m3-084",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:05.791Z",
+      "checkedAt": "2026-12-22T20:42:44.745Z",
       "sales": [
         {
           "id": "https://www.cardhobby.com/",
@@ -23365,10 +23925,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0948b590-8de5-41b4-87e4-e7f09fd8ca4e/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:05.830Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:44.592Z確認",
       "catalogId": "jp-m3-085",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:05.830Z",
+      "checkedAt": "2026-12-22T20:42:44.592Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/298587428257",
@@ -23418,11 +23978,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0948b590-8de5-41b4-87e4-e7f09fd8ca4e/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:05.608Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:44.510Z確認",
       "catalogId": "jp-m3-085",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:05.608Z",
+      "checkedAt": "2026-12-22T20:42:44.510Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/407442612475",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/940163973747",
+          "date": "2026-12-20",
+          "price": 7,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/138006896930",
           "date": "2026-12-16",
@@ -23527,11 +24103,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/0948b590-8de5-41b4-87e4-e7f09fd8ca4e/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:05.115Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:43.755Z確認",
       "catalogId": "jp-m3-085",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:05.115Z",
+      "checkedAt": "2026-12-22T20:42:43.755Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/117571537388",
+          "date": "2026-12-21",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
         {
           "id": "https://www.ebay.com/itm/117565280241",
           "date": "2026-12-19",
@@ -24444,11 +25028,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/7aa11310-03be-4ffd-a36b-9b87804f98fc/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:05.627Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:44.119Z確認",
       "catalogId": "jp-m3-086",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:05.627Z",
+      "checkedAt": "2026-12-22T20:42:44.119Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/117564415651",
+          "date": "2026-12-20",
+          "price": 14,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117564415549",
+          "date": "2026-12-20",
+          "price": 11,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/801058803247",
           "date": "2026-12-19",
@@ -24521,11 +25121,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/7aa11310-03be-4ffd-a36b-9b87804f98fc/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:05.530Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:44.015Z確認",
       "catalogId": "jp-m3-086",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:05.530Z",
+      "checkedAt": "2026-12-22T20:42:44.015Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/377663405804",
+          "date": "2026-12-20",
+          "price": 28,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
+        {
+          "id": "https://www.ebay.com/itm/287795194159",
+          "date": "2026-12-20",
+          "price": 9,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/801058802470",
           "date": "2026-12-18",
@@ -25270,11 +25886,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/7aa11310-03be-4ffd-a36b-9b87804f98fc/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:05.067Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:43.809Z確認",
       "catalogId": "jp-m3-086",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:05.067Z",
+      "checkedAt": "2026-12-22T20:42:43.809Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/307347210195",
+          "date": "2026-12-21",
+          "price": 31,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307333167305",
+          "date": "2026-12-21",
+          "price": 26,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117576742933",
+          "date": "2026-12-21",
+          "price": 25,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117567556791",
+          "date": "2026-12-21",
+          "price": 22,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.cardhobby.com/",
           "date": "2026-12-19",
@@ -27771,10 +28419,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/38ace87e-5d59-4322-92f5-45c154a4ebc9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:09.292Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:48.522Z確認",
       "catalogId": "jp-m3-087",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:09.292Z",
+      "checkedAt": "2026-12-22T20:42:48.522Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/860125708422",
@@ -27832,10 +28480,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/38ace87e-5d59-4322-92f5-45c154a4ebc9/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:09.217Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:48.442Z確認",
       "catalogId": "jp-m3-087",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:09.217Z",
+      "checkedAt": "2026-12-22T20:42:48.442Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117563755722",
@@ -28466,10 +29114,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/33359f81-774c-46a0-9738-78d3142361c0/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:09.094Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:48.294Z確認",
       "catalogId": "jp-m3-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:09.094Z",
+      "checkedAt": "2026-12-22T20:42:48.294Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117336471389",
@@ -28495,10 +29143,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/33359f81-774c-46a0-9738-78d3142361c0/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:08.956Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:48.221Z確認",
       "catalogId": "jp-m3-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:08.956Z",
+      "checkedAt": "2026-12-22T20:42:48.221Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307298325551",
@@ -28572,11 +29220,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/33359f81-774c-46a0-9738-78d3142361c0/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:08.375Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:47.834Z確認",
       "catalogId": "jp-m3-088",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:08.375Z",
+      "checkedAt": "2026-12-22T20:42:47.834Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/117563715881",
+          "date": "2026-12-21",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.pwccmarketplace.com/items/6958281",
+          "date": "2026-12-20",
+          "price": 32,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "オークション"
+        },
         {
           "id": "https://www.cardhobby.com/",
           "date": "2026-12-17",
@@ -28993,10 +29657,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/8aeab02b-8241-4d52-ac7e-2851b727cc82/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:08.813Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:48.057Z確認",
       "catalogId": "jp-m3-089",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:08.813Z",
+      "checkedAt": "2026-12-22T20:42:48.057Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/327323353618",
@@ -29022,10 +29686,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/8aeab02b-8241-4d52-ac7e-2851b727cc82/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:08.720Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:47.957Z確認",
       "catalogId": "jp-m3-089",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:08.720Z",
+      "checkedAt": "2026-12-22T20:42:47.957Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307328266239",
@@ -29171,11 +29835,35 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/8aeab02b-8241-4d52-ac7e-2851b727cc82/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:08.521Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:47.777Z確認",
       "catalogId": "jp-m3-089",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:08.521Z",
+      "checkedAt": "2026-12-22T20:42:47.777Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900160449748",
+          "date": "2026-12-21",
+          "price": 21,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117564247036",
+          "date": "2026-12-20",
+          "price": 26,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/128252735537",
+          "date": "2026-12-20",
+          "price": 15,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/366869455349",
           "date": "2026-12-19",
@@ -29696,10 +30384,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/a6d9f035-b8d2-4ac8-ba44-09f155d0d5e1/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:12.621Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:52.629Z確認",
       "catalogId": "jp-m3-090",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:12.621Z",
+      "checkedAt": "2026-12-22T20:42:52.629Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117454333808",
@@ -29733,10 +30421,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/a6d9f035-b8d2-4ac8-ba44-09f155d0d5e1/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:12.225Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:52.542Z確認",
       "catalogId": "jp-m3-090",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:12.225Z",
+      "checkedAt": "2026-12-22T20:42:52.542Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117486319464",
@@ -29802,11 +30490,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/a6d9f035-b8d2-4ac8-ba44-09f155d0d5e1/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:11.954Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:51.911Z確認",
       "catalogId": "jp-m3-090",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:11.954Z",
+      "checkedAt": "2026-12-22T20:42:51.911Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/117576905374",
+          "date": "2026-12-21",
+          "price": 20,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/366869459198",
           "date": "2026-12-19",
@@ -30199,10 +30895,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/bebdd02b-f0a4-4c84-9560-13709261192b/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:12.483Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:52.368Z確認",
       "catalogId": "jp-m3-091",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:12.483Z",
+      "checkedAt": "2026-12-22T20:42:52.368Z",
       "sales": [
         {
           "id": "https://www.fanaticscollect.com/buy-now/81a287cc-b078-4740-b3b0-780e84f3b7a2",
@@ -30236,10 +30932,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/bebdd02b-f0a4-4c84-9560-13709261192b/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:12.248Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:52.276Z確認",
       "catalogId": "jp-m3-091",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:12.248Z",
+      "checkedAt": "2026-12-22T20:42:52.276Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117571349871",
@@ -30726,10 +31422,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ec8a8844-c633-448f-a5f9-cca28c49bcdf/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:12.235Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:52.111Z確認",
       "catalogId": "jp-m3-092",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:12.235Z",
+      "checkedAt": "2026-12-22T20:42:52.111Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900066831646",
@@ -30755,10 +31451,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ec8a8844-c633-448f-a5f9-cca28c49bcdf/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:12.108Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:52.027Z確認",
       "catalogId": "jp-m3-092",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:12.108Z",
+      "checkedAt": "2026-12-22T20:42:52.027Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/318919075140",
@@ -30864,10 +31560,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/ec8a8844-c633-448f-a5f9-cca28c49bcdf/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:11.941Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:51.827Z確認",
       "catalogId": "jp-m3-092",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:11.941Z",
+      "checkedAt": "2026-12-22T20:42:51.827Z",
       "sales": [
         {
           "id": "https://www.fanaticscollect.com/buy-now/c538ac2b-7311-4587-94f6-4cea97ddaa9a",
@@ -31413,10 +32109,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/32458c6e-1275-407e-9c8d-1fdba69a2f2c/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:16.072Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:56.557Z確認",
       "catalogId": "jp-m2a-194",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:16.072Z",
+      "checkedAt": "2026-12-22T20:42:56.557Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/298565353139",
@@ -31458,10 +32154,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/32458c6e-1275-407e-9c8d-1fdba69a2f2c/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:15.990Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:56.474Z確認",
       "catalogId": "jp-m2a-194",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:15.990Z",
+      "checkedAt": "2026-12-22T20:42:56.474Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/157956428727",
@@ -32228,10 +32924,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/84aa8365-6e90-4f3d-af16-5b664eb71da6/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:15.857Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:56.307Z確認",
       "catalogId": "jp-m2a-195",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:15.857Z",
+      "checkedAt": "2026-12-22T20:42:56.307Z",
       "sales": [
         {
           "id": "https://www.cardhobby.com/",
@@ -32305,10 +33001,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/84aa8365-6e90-4f3d-af16-5b664eb71da6/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:15.767Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:56.181Z確認",
       "catalogId": "jp-m2a-195",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:15.767Z",
+      "checkedAt": "2026-12-22T20:42:56.181Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307317314890",
@@ -33051,10 +33747,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/cbba64e1-42e8-4210-831c-453a2ed613a6/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:15.608Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:55.860Z確認",
       "catalogId": "jp-m2a-196",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:15.608Z",
+      "checkedAt": "2026-12-22T20:42:55.860Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117484746599",
@@ -33112,11 +33808,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/cbba64e1-42e8-4210-831c-453a2ed613a6/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:15.507Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:55.720Z確認",
       "catalogId": "jp-m2a-196",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:15.507Z",
+      "checkedAt": "2026-12-22T20:42:55.720Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/860228705303",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/137956974778",
           "date": "2026-12-09",
@@ -33253,11 +33957,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/cbba64e1-42e8-4210-831c-453a2ed613a6/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:15.321Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:55.457Z確認",
       "catalogId": "jp-m2a-196",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:15.321Z",
+      "checkedAt": "2026-12-22T20:42:55.457Z",
       "sales": [
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/ef67aac7-29f6-459b-b7cc-486c08fb1618",
+          "date": "2026-12-20",
+          "price": 22,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/860216313839",
+          "date": "2026-12-20",
+          "price": 18,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/366785813823",
           "date": "2026-12-18",
@@ -33706,10 +34426,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/9359314e-483e-469f-b2a6-ee05509b0847/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:19.653Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:00.530Z確認",
       "catalogId": "jp-m2a-197",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:19.653Z",
+      "checkedAt": "2026-12-22T20:43:00.530Z",
       "sales": [
         {
           "id": "https://www.fanaticscollect.com/buy-now/420e4f72-d906-41fb-86a4-6c86ada4f24f",
@@ -33807,10 +34527,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/9359314e-483e-469f-b2a6-ee05509b0847/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:19.565Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:00.436Z確認",
       "catalogId": "jp-m2a-197",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:19.565Z",
+      "checkedAt": "2026-12-22T20:43:00.436Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/287791995714",
@@ -34020,10 +34740,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/9359314e-483e-469f-b2a6-ee05509b0847/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:19.476Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:59.814Z確認",
       "catalogId": "jp-m2a-197",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:19.476Z",
+      "checkedAt": "2026-12-22T20:42:59.814Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/168921182520",
@@ -34521,10 +35241,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2eb4c08b-d3aa-4616-ab79-463e8a70b3be/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:19.337Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:00.257Z確認",
       "catalogId": "jp-m2a-198",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:19.337Z",
+      "checkedAt": "2026-12-22T20:43:00.257Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/147497784011",
@@ -34574,10 +35294,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2eb4c08b-d3aa-4616-ab79-463e8a70b3be/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:19.062Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:00.156Z確認",
       "catalogId": "jp-m2a-198",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:19.062Z",
+      "checkedAt": "2026-12-22T20:43:00.156Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/287781627778",
@@ -34771,11 +35491,35 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2eb4c08b-d3aa-4616-ab79-463e8a70b3be/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:18.889Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:59.660Z確認",
       "catalogId": "jp-m2a-198",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:18.889Z",
+      "checkedAt": "2026-12-22T20:42:59.660Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/137995916427",
+          "date": "2026-12-20",
+          "price": 53,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307340523842",
+          "date": "2026-12-20",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307345351560",
+          "date": "2026-12-20",
+          "price": 28,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.cardhobby.com/",
           "date": "2026-12-19",
@@ -35336,11 +36080,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/f22daf7d-31ad-4db8-a152-3b15b0d41b8b/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:19.212Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:59.969Z確認",
       "catalogId": "jp-m2a-199",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:19.212Z",
+      "checkedAt": "2026-12-22T20:42:59.969Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900165788666",
+          "date": "2026-12-21",
+          "price": 18,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/198878055333",
+          "date": "2026-12-20",
+          "price": 15,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117564415592",
+          "date": "2026-12-20",
+          "price": 14,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/307328413890",
+          "date": "2026-12-20",
+          "price": 13,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/366777351256",
           "date": "2026-12-13",
@@ -35741,11 +36517,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/f22daf7d-31ad-4db8-a152-3b15b0d41b8b/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:19.071Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:59.844Z確認",
       "catalogId": "jp-m2a-199",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:19.071Z",
+      "checkedAt": "2026-12-22T20:42:59.844Z",
       "sales": [
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/bb739bcc-8c43-4eb6-98d6-10bc69a2dcf2",
+          "date": "2026-12-22",
+          "price": 18,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/29a1df41-0fa4-4dbd-869d-71e9f2bf9f6e",
+          "date": "2026-12-21",
+          "price": 32,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/407438699117",
+          "date": "2026-12-21",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/800777841847",
+          "date": "2026-12-20",
+          "price": 43,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
         {
           "id": "https://www.ebay.com/itm/840227382257",
           "date": "2026-12-19",
@@ -37482,11 +38290,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/f22daf7d-31ad-4db8-a152-3b15b0d41b8b/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:18.955Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:42:59.740Z確認",
       "catalogId": "jp-m2a-199",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:18.955Z",
+      "checkedAt": "2026-12-22T20:42:59.740Z",
       "sales": [
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/07fa3c45-a7ae-4fa1-a0dd-50f6e68f455e",
+          "date": "2026-12-22",
+          "price": 47,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/638d92ff-ddb0-443b-ad70-4a2b0f408aad",
+          "date": "2026-12-21",
+          "price": 75,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/900160705754",
+          "date": "2026-12-21",
+          "price": 57,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/900186049947",
+          "date": "2026-12-21",
+          "price": 48,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
         {
           "id": "https://www.cardhobby.com/",
           "date": "2026-12-19",
@@ -39903,10 +40743,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/77d848bd-9cf0-4974-a106-e0072d72794a/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:23.485Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:04.618Z確認",
       "catalogId": "jp-m2a-200",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:23.485Z",
+      "checkedAt": "2026-12-22T20:43:04.618Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/128131370431",
@@ -39964,10 +40804,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/77d848bd-9cf0-4974-a106-e0072d72794a/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:23.394Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:04.542Z確認",
       "catalogId": "jp-m2a-200",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:23.394Z",
+      "checkedAt": "2026-12-22T20:43:04.542Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/920242992152",
@@ -40137,11 +40977,35 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/77d848bd-9cf0-4974-a106-e0072d72794a/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:23.306Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:04.472Z確認",
       "catalogId": "jp-m2a-200",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:23.306Z",
+      "checkedAt": "2026-12-22T20:43:04.472Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/117568474509",
+          "date": "2026-12-21",
+          "price": 29,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.cardhobby.com/",
+          "date": "2026-12-20",
+          "price": 21,
+          "currency": "USD",
+          "source": "CardHobby",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/820364530147",
+          "date": "2026-12-20",
+          "price": 36,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
         {
           "id": "https://www.ebay.com/itm/900163892569",
           "date": "2026-12-19",
@@ -40172,14 +41036,6 @@
           "price": 22,
           "currency": "USD",
           "source": "eBay",
-          "type": "オークション"
-        },
-        {
-          "id": "https://www.cardhobby.com/",
-          "date": "2026-12-09",
-          "price": 26,
-          "currency": "USD",
-          "source": "CardHobby",
           "type": "オークション"
         },
         {
@@ -40422,10 +41278,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/98f0a035-517c-4207-837f-2adfda4ca30e/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:23.173Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:04.330Z確認",
       "catalogId": "jp-m2a-201",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:23.173Z",
+      "checkedAt": "2026-12-22T20:43:04.330Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/147497784027",
@@ -40467,10 +41323,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/98f0a035-517c-4207-837f-2adfda4ca30e/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:23.075Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:04.230Z確認",
       "catalogId": "jp-m2a-201",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:23.075Z",
+      "checkedAt": "2026-12-22T20:43:04.230Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/128257764893",
@@ -41021,10 +41877,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/f0b02ab8-cb38-4f75-aecc-6269255a58d8/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:22.805Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:03.925Z確認",
       "catalogId": "jp-m2a-202",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:22.805Z",
+      "checkedAt": "2026-12-22T20:43:03.925Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/327487862207",
@@ -41090,10 +41946,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/f0b02ab8-cb38-4f75-aecc-6269255a58d8/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:22.711Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:03.817Z確認",
       "catalogId": "jp-m2a-202",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:22.711Z",
+      "checkedAt": "2026-12-22T20:43:03.817Z",
       "sales": [
         {
           "id": "https://www.cardhobby.com/",
@@ -41303,11 +42159,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/f0b02ab8-cb38-4f75-aecc-6269255a58d8/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:22.610Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:03.703Z確認",
       "catalogId": "jp-m2a-202",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:22.610Z",
+      "checkedAt": "2026-12-22T20:43:03.703Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900171439296",
+          "date": "2026-12-21",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/336887063655",
           "date": "2026-12-20",
@@ -41315,6 +42179,14 @@
           "currency": "USD",
           "source": "eBay",
           "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.cardhobby.com/",
+          "date": "2026-12-20",
+          "price": 26,
+          "currency": "USD",
+          "source": "CardHobby",
+          "type": "オークション"
         },
         {
           "id": "https://www.ebay.com/itm/327504148998",
@@ -41402,14 +42274,6 @@
           "price": 20,
           "currency": "USD",
           "source": "eBay",
-          "type": "オークション"
-        },
-        {
-          "id": "https://www.cardhobby.com/",
-          "date": "2026-12-05",
-          "price": 26,
-          "currency": "USD",
-          "source": "CardHobby",
           "type": "オークション"
         },
         {
@@ -41924,10 +42788,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/c1a7c23a-88ab-4075-9bc1-2fe456b3285f/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:26.852Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:08.641Z確認",
       "catalogId": "jp-m2a-203",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:26.852Z",
+      "checkedAt": "2026-12-22T20:43:08.641Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/178456809588",
@@ -42009,11 +42873,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/c1a7c23a-88ab-4075-9bc1-2fe456b3285f/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:26.768Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:08.541Z確認",
       "catalogId": "jp-m2a-203",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:26.768Z",
+      "checkedAt": "2026-12-22T20:43:08.541Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900183030192",
+          "date": "2026-12-21",
+          "price": 25,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
+        {
+          "id": "https://www.ebay.com/itm/900100556524",
+          "date": "2026-12-21",
+          "price": 24,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
         {
           "id": "https://www.ebay.com/itm/267740996322",
           "date": "2026-12-18",
@@ -42190,10 +43070,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/c1a7c23a-88ab-4075-9bc1-2fe456b3285f/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:26.392Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:08.464Z確認",
       "catalogId": "jp-m2a-203",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:26.392Z",
+      "checkedAt": "2026-12-22T20:43:08.464Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/801040140370",
@@ -42459,10 +43339,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2718c45e-ab6a-40b9-9392-d252fc724931/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:26.546Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:08.321Z確認",
       "catalogId": "jp-m2a-204",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:26.546Z",
+      "checkedAt": "2026-12-22T20:43:08.321Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/198725804227",
@@ -42520,10 +43400,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2718c45e-ab6a-40b9-9392-d252fc724931/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:26.422Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:08.240Z確認",
       "catalogId": "jp-m2a-204",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:26.422Z",
+      "checkedAt": "2026-12-22T20:43:08.240Z",
       "sales": [
         {
           "id": "https://www.fanaticscollect.com/buy-now/a2abd257-a29c-4268-b437-63e2149413fe",
@@ -42757,11 +43637,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2718c45e-ab6a-40b9-9392-d252fc724931/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:26.121Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:07.727Z確認",
       "catalogId": "jp-m2a-204",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:26.121Z",
+      "checkedAt": "2026-12-22T20:43:07.727Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/900166292786",
+          "date": "2026-12-20",
+          "price": 13,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.cardhobby.com/",
           "date": "2026-12-19",
@@ -43514,10 +44402,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/46eaa882-b28b-4f24-9917-ab99044aef33/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:26.492Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:08.040Z確認",
       "catalogId": "jp-m2a-205",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:26.492Z",
+      "checkedAt": "2026-12-22T20:43:08.040Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900125575799",
@@ -43655,11 +44543,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/46eaa882-b28b-4f24-9917-ab99044aef33/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:26.396Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:07.940Z確認",
       "catalogId": "jp-m2a-205",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:26.396Z",
+      "checkedAt": "2026-12-22T20:43:07.940Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/327512296587",
+          "date": "2026-12-21",
+          "price": 20,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/128254877165",
+          "date": "2026-12-20",
+          "price": 16,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/206777332830",
           "date": "2026-12-18",
@@ -44276,11 +45180,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/46eaa882-b28b-4f24-9917-ab99044aef33/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:25.703Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:07.846Z確認",
       "catalogId": "jp-m2a-205",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:25.703Z",
+      "checkedAt": "2026-12-22T20:43:07.846Z",
       "sales": [
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/69592e11-b8e3-49ba-8c04-f524b45b0e46",
+          "date": "2026-12-22",
+          "price": 45,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/366634759905",
+          "date": "2026-12-21",
+          "price": 35,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
+        {
+          "id": "https://www.ebay.com/itm/287810027151",
+          "date": "2026-12-21",
+          "price": 34,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/59731cf0-614f-4fdc-8391-eb4a654c59c7",
+          "date": "2026-12-21",
+          "price": 30,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/336950597159",
           "date": "2026-12-20",
@@ -46689,10 +47625,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/be61e266-00b3-47c9-8a80-3fe836e84e70/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:30.453Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:12.863Z確認",
       "catalogId": "jp-m2a-206",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:30.453Z",
+      "checkedAt": "2026-12-22T20:43:12.863Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/800413205325",
@@ -46742,11 +47678,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/be61e266-00b3-47c9-8a80-3fe836e84e70/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:30.369Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:12.767Z確認",
       "catalogId": "jp-m2a-206",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:30.369Z",
+      "checkedAt": "2026-12-22T20:43:12.767Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/287795199587",
+          "date": "2026-12-20",
+          "price": 9,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/801036994506",
           "date": "2026-12-19",
@@ -46923,11 +47867,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/be61e266-00b3-47c9-8a80-3fe836e84e70/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:29.980Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:12.317Z確認",
       "catalogId": "jp-m2a-206",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:29.980Z",
+      "checkedAt": "2026-12-22T20:43:12.317Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/860237701528",
+          "date": "2026-12-21",
+          "price": 29,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
         {
           "id": "https://www.ebay.com/itm/366865185374",
           "date": "2026-12-19",
@@ -47608,10 +48560,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/c6e31adf-c602-4e11-991f-b25fb0dd0559/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:30.252Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:12.453Z確認",
       "catalogId": "jp-m2a-207",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:30.252Z",
+      "checkedAt": "2026-12-22T20:43:12.453Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/336922176064",
@@ -47677,11 +48629,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/c6e31adf-c602-4e11-991f-b25fb0dd0559/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:30.156Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:12.337Z確認",
       "catalogId": "jp-m2a-207",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:30.156Z",
+      "checkedAt": "2026-12-22T20:43:12.337Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/267748517035",
+          "date": "2026-12-22",
+          "price": 19,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
+        {
+          "id": "https://www.fanaticscollect.com/buy-now/d62d4305-5a70-48b3-a591-12316daaebfc",
+          "date": "2026-12-21",
+          "price": 15,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "ベストオファー"
+        },
         {
           "id": "https://www.ebay.com/itm/307310094138",
           "date": "2026-12-13",
@@ -48479,10 +49447,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/292902cf-7613-468a-a1e6-764a4175cbf4/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:29.911Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:12.131Z確認",
       "catalogId": "jp-m2a-208",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:29.911Z",
+      "checkedAt": "2026-12-22T20:43:12.131Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307342402611",
@@ -48564,10 +49532,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/292902cf-7613-468a-a1e6-764a4175cbf4/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:29.770Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:12.048Z確認",
       "catalogId": "jp-m2a-208",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:29.770Z",
+      "checkedAt": "2026-12-22T20:43:12.048Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/307328723700",
@@ -48849,11 +49817,27 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/292902cf-7613-468a-a1e6-764a4175cbf4/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:29.607Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:11.965Z確認",
       "catalogId": "jp-m2a-208",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:29.607Z",
+      "checkedAt": "2026-12-22T20:43:11.965Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/128255360568",
+          "date": "2026-12-21",
+          "price": 22,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.ebay.com/itm/117574744733",
+          "date": "2026-12-20",
+          "price": 27,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
         {
           "id": "https://www.ebay.com/itm/117571677626",
           "date": "2026-12-18",
@@ -50094,10 +51078,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/09d0d96e-843f-4445-b30c-dee4534e208c/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:34.019Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:16.891Z確認",
       "catalogId": "jp-m2a-209",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:34.019Z",
+      "checkedAt": "2026-12-22T20:43:16.891Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/287654456825",
@@ -50155,10 +51139,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/09d0d96e-843f-4445-b30c-dee4534e208c/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:33.920Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:16.789Z確認",
       "catalogId": "jp-m2a-209",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:33.920Z",
+      "checkedAt": "2026-12-22T20:43:16.789Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900163892617",
@@ -50320,10 +51304,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/09d0d96e-843f-4445-b30c-dee4534e208c/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:33.840Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:16.721Z確認",
       "catalogId": "jp-m2a-209",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:33.840Z",
+      "checkedAt": "2026-12-22T20:43:16.721Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/407427217266",
@@ -50973,10 +51957,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/78b3fe90-531f-482a-8f5a-99d279d81355/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:33.709Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:16.555Z確認",
       "catalogId": "jp-m2a-210",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:33.709Z",
+      "checkedAt": "2026-12-22T20:43:16.555Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/801058742795",
@@ -51122,10 +52106,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/78b3fe90-531f-482a-8f5a-99d279d81355/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:33.638Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:16.467Z確認",
       "catalogId": "jp-m2a-210",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:33.638Z",
+      "checkedAt": "2026-12-22T20:43:16.467Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/900160620818",
@@ -53572,10 +54556,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2c27689d-8878-40c2-b661-a4d36d2e125c/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:33.301Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:16.210Z確認",
       "catalogId": "jp-m2a-211",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:33.301Z",
+      "checkedAt": "2026-12-22T20:43:16.210Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117394198902",
@@ -53633,10 +54617,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/2c27689d-8878-40c2-b661-a4d36d2e125c/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:03:33.191Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:43:16.122Z確認",
       "catalogId": "jp-m2a-211",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:03:33.191Z",
+      "checkedAt": "2026-12-22T20:43:16.122Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/128229613214",
@@ -205817,10 +206801,10 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/9437e303-ae7d-43ca-a0e2-6a69ad2e18c4/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:00:49.667Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:24.860Z確認",
       "catalogId": "jp-sv2d-079",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:00:49.667Z",
+      "checkedAt": "2026-12-22T20:40:24.860Z",
       "sales": [
         {
           "id": "https://www.ebay.com/itm/117310077411",
@@ -205878,11 +206862,19 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/9437e303-ae7d-43ca-a0e2-6a69ad2e18c4/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:00:49.608Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:24.792Z確認",
       "catalogId": "jp-sv2d-079",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:00:49.608Z",
+      "checkedAt": "2026-12-22T20:40:24.792Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/820482792460",
+          "date": "2026-12-21",
+          "price": 30,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "即決"
+        },
         {
           "id": "https://www.ebay.com/itm/366839893639",
           "date": "2026-12-08",
@@ -206043,11 +207035,43 @@
       "language": "日本語",
       "imageUrl": "",
       "url": "https://alt.xyz/itm/9437e303-ae7d-43ca-a0e2-6a69ad2e18c4/external",
-      "provenance": "ALT公開商品ページ／2026-12-20T19:00:49.539Z確認",
+      "provenance": "ALT公開商品ページ／2026-12-22T20:40:24.711Z確認",
       "catalogId": "jp-sv2d-079",
       "checkState": "verified",
-      "checkedAt": "2026-12-20T19:00:49.539Z",
+      "checkedAt": "2026-12-22T20:40:24.711Z",
       "sales": [
+        {
+          "id": "https://www.ebay.com/itm/178444754991",
+          "date": "2026-12-21",
+          "price": 58,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/128260801232",
+          "date": "2026-12-21",
+          "price": 42,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "ベストオファー"
+        },
+        {
+          "id": "https://www.ebay.com/itm/801031769702",
+          "date": "2026-12-20",
+          "price": 66,
+          "currency": "USD",
+          "source": "eBay",
+          "type": "オークション"
+        },
+        {
+          "id": "https://www.pwccmarketplace.com/items/6940437",
+          "date": "2026-12-20",
+          "price": 44,
+          "currency": "USD",
+          "source": "Fanatics Collect",
+          "type": "オークション"
+        },
         {
           "id": "https://www.ebay.com/itm/307329999682",
           "date": "2026-12-19",
