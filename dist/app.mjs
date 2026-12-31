@@ -5,13 +5,16 @@ import {syncConfig} from './sync-config.mjs';
 import {validateDataset, filterProducts, exportCsv, datasetFromCsv, safeUrl} from './core.mjs';
 import {validateCatalog, catalogProducts, availabilityLabel} from './catalog.mjs';
 import {renderPendingDetail} from './catalog-ui.mjs';
+import {renderHistoryInsights} from './history-insights-ui.mjs?v=20261231-market1';
 
 const $=id=>document.getElementById(id);
 const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const failedThumbs=new Set();
+const thumbnail=p=>{const ref=safeUrl(p.catalogImageUrl),graded=safeUrl(p.imageUrl),url=imported?'':ref||graded,caption=imported&&(ref||graded)?'取込画像は履歴詳細で確認':failedThumbs.has(url)?'画像を表示できません':ref?'参考画像（カード単体）':graded?'PSA '+p.grade+' の登録画像':'画像未登録';return '<figure class="market-card-image">'+(url&&!failedThumbs.has(url)?'<img loading="lazy" decoding="async" referrerpolicy="no-referrer" width="94" height="132" src="'+escapeHtml(url)+'" alt="'+escapeHtml(p.name+' '+caption)+'">':'<div class="market-no-image">'+(url?'画像表示不可':imported&&(ref||graded)?'詳細で<br>確認':'画像<br>未登録')+'</div>')+'<figcaption>'+escapeHtml(caption)+'</figcaption></figure>';};
 const money=n=>'$'+new Intl.NumberFormat('en-US',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2}).format(n);
 const date=d=>d.replaceAll('-','/');
 let dataset={products:[]}, selectedId='', visible=[], loadSequence=0, imported=false;
-let fx=null,manualRate=null,historyProductId='';
+let fx=null,manualRate=null,historyProductId='',historyWindow='30d';
 const yen=n=>{const amount=yenAmount(n,manualRate??fx?.rate);return amount===null?'円換算未取得':'約 '+new Intl.NumberFormat('ja-JP').format(amount)+'円';};
 let latestRun=null, remoteAvailable=false, runStatusKnown=false;
 let catalog={cards:[]},shownLimit=50,comparisonProducts=[];
@@ -44,9 +47,10 @@ function render(){
     $('empty-clear')?.addEventListener('click',clearFilters);updateUrl();return;
   }
 
-  $('results').innerHTML=listed.slice(0,shownLimit).map(p=>`<article class="result-card"><div class="card-identity"><div class="card-top"><span class="tag rarity">${escapeHtml(p.rarity)}</span><span class="card-number">${escapeHtml(p.number)}</span></div><h3 class="card-name">${escapeHtml(p.name)}</h3><p class="card-subtitle">${escapeHtml(p.set||p.nameEn)}</p></div>${comparisonHtml(p,true)}</article>`).join('')+(listed.length>shownLimit?`<button class="button show-more" id="show-more">さらに50件を表示（${shownLimit} / ${listed.length}種類）</button>`:'');
+  $('results').innerHTML=listed.slice(0,shownLimit).map(p=>`<article class="result-card"><div class="card-identity">${thumbnail(p)}<div class="market-card-copy"><div class="card-top"><span class="tag rarity">${escapeHtml(p.rarity)}</span><span class="card-number">${escapeHtml(p.number)}</span></div><h3 class="card-name">${escapeHtml(p.name)}</h3><p class="card-subtitle">${escapeHtml(p.set||p.nameEn)}</p><p class="market-card-meta">${escapeHtml([p.setCode,p.language].filter(Boolean).join(" / "))}</p></div></div>${comparisonHtml(p,true)}</article>`).join('')+(listed.length>shownLimit?`<button class="button show-more" id="show-more">さらに50件を表示（${shownLimit} / ${listed.length}種類）</button>`:'');
+  $('results').querySelectorAll('.market-card-image img').forEach(img=>img.addEventListener('error',()=>{failedThumbs.add(img.src);const figure=img.parentElement;img.replaceWith(Object.assign(document.createElement('div'),{className:'market-no-image',textContent:'画像表示不可'}));figure.querySelector('figcaption').textContent='画像を表示できません';},{once:true}));
   $('results').querySelectorAll('[data-history-id]').forEach(b=>b.addEventListener('click',()=>{
-   historyProductId=b.dataset.historyId;renderGradeHistory();$('detail-dialog').showModal();
+   historyProductId=b.dataset.historyId;renderGradeHistory();$('detail-dialog').showModal();$('detail-dialog').scrollTop=0;
   }));
   $('results').querySelectorAll('[data-quick-add]').forEach(b=>b.addEventListener('click',()=>{
    const input=b.closest('.quick-entry').querySelector('input');const draft=entryDrafts.get(draftKey(b.dataset.card,b.dataset.grade));quickPurchase(b.dataset.card,b.dataset.grade,Number(input.value),draft?.revision);
@@ -85,8 +89,11 @@ function renderGradeHistory(){
 function renderDetail(p){
   if(!p.sales.length){renderPendingDetail($('detail'),p);return;}
   const latest=p.sales[0], oldest=p.sales.at(-1), image=safeUrl(p.imageUrl), url=safeUrl(p.url,{altOnly:true});
+  const sameDay=p.sales.filter(s=>s.date===latest.date);const dayPrices=sameDay.reduce((r,s)=>[Math.min(r[0],s.price),Math.max(r[1],s.price)],[Infinity,-Infinity]),dayMin=dayPrices[0],dayMax=dayPrices[1];
+  const latestDayNote=sameDay.length>1?'最新日掲載の1件。'+sameDay.length+'件・'+money(dayMin)+(dayMax===dayMin?'':'〜'+money(dayMax))+'（同日順未確認）':'最新日の収録1件（日付順）';
   const subtitle=[p.nameEn,p.number?'#'+p.number:'',p.set,p.setCode].filter(Boolean).join(' / ');
-  $('detail').innerHTML=`<div class="detail-head"><div class="detail-topline"><div class="detail-tags"><span class="tag grade">PSA ${escapeHtml(p.grade)}</span><span class="tag rarity">${escapeHtml(p.rarity)}</span>${p.language?`<span class="tag">${escapeHtml(p.language)}</span>`:''}</div>${url?`<a class="source-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">ALTで見る ↗</a>`:''}</div><h2>${escapeHtml(p.name)}</h2><p class="detail-subtitle">${escapeHtml(subtitle)}</p><div class="overview"><div class="product-image">${image?`<img id="card-image" src="${escapeHtml(image)}" alt="${escapeHtml(p.name)} PSA ${escapeHtml(p.grade)}" referrerpolicy="no-referrer">`:`<div class="no-image"><strong>PSA ${escapeHtml(p.grade)}</strong>商品画像未登録</div>`}</div><div class="latest"><div class="latest-label">直近の成約価格 <span class="tag">LATEST SALE</span></div><div class="big-price">${money(latest.price)}<span>USD</span></div><div class="yen-price">${yen(latest.price)}</div><div class="latest-meta"><time datetime="${latest.date}">${date(latest.date)}</time><span class="source-badge">${escapeHtml(latest.source)}</span><span>${escapeHtml(latest.type)}</span></div></div></div><dl class="detail-facts"><div><dt>鑑定グレード</dt><dd>PSA ${escapeHtml(p.grade)}</dd></div><div><dt>収録した取引</dt><dd>${p.sales.length.toLocaleString()}件</dd></div><div><dt>収録期間</dt><dd>${date(oldest.date)}〜</dd></div></dl></div><section class="history-section"><div class="history-title"><h3>最近の取引</h3><span>TRANSACTION HISTORY</span></div><div class="table-wrap"><table><thead><tr><th scope="col">成約日</th><th scope="col">取引元</th><th scope="col">取引方法</th><th scope="col">価格（USD）</th></tr></thead><tbody>${p.sales.map((s,i)=>`<tr><td><time datetime="${s.date}">${date(s.date)}</time>${i===0?'<span class="new-tag">最新</span>':''}</td><td><span class="source-badge">${escapeHtml(s.source)}</span></td><td>${escapeHtml(s.type)}</td><td class="price">${money(s.price)}<small class="yen-price">${yen(s.price)}</small></td></tr>`).join('')}</tbody></table></div><div class="provenance">データの出典：${escapeHtml(p.provenance)}<br>収録範囲内の履歴です。同日取引の時間・順序、送料・税の内訳は確認できていません。</div></section>`;
+  $('detail').innerHTML=`<div class="detail-head"><div class="detail-topline"><div class="detail-tags"><span class="tag grade">PSA ${escapeHtml(p.grade)}</span><span class="tag rarity">${escapeHtml(p.rarity)}</span>${p.language?`<span class="tag">${escapeHtml(p.language)}</span>`:''}</div>${url?`<a class="source-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">ALTで見る ↗</a>`:''}</div><h2>${escapeHtml(p.name)}</h2><p class="detail-subtitle">${escapeHtml(subtitle)}</p><div class="overview"><div class="product-image">${image?`<img id="card-image" src="${escapeHtml(image)}" alt="${escapeHtml(p.name)} PSA ${escapeHtml(p.grade)}" referrerpolicy="no-referrer">`:`<div class="no-image"><strong>PSA ${escapeHtml(p.grade)}</strong>商品画像未登録</div>`}</div><div class="latest"><div class="latest-label">直近の成約価格（日付順） <span class="tag">最新日</span></div><div class="big-price">${money(latest.price)}<span>USD</span></div><div class="yen-price">${yen(latest.price)}</div><p class="market-latest-note">${escapeHtml(latestDayNote)}</p><div class="latest-meta"><time datetime="${latest.date}">${date(latest.date)}</time><span class="source-badge">${escapeHtml(latest.source)}</span><span>${escapeHtml(latest.type)}</span></div></div></div><dl class="detail-facts"><div><dt>鑑定グレード</dt><dd>PSA ${escapeHtml(p.grade)}</dd></div><div><dt>収録した取引</dt><dd>${p.sales.length.toLocaleString()}件</dd></div><div><dt>収録期間</dt><dd>${date(oldest.date)}〜${date(latest.date)}</dd></div></dl></div><section id="market-insights" class="market-insights" aria-label="収録成約の価格推移"></section><section class="history-section"><div class="history-title"><h3>最近の取引</h3><span>TRANSACTION HISTORY</span></div><div class="table-wrap"><table><thead><tr><th scope="col">成約日</th><th scope="col">取引元</th><th scope="col">取引方法</th><th scope="col">価格（USD）</th></tr></thead><tbody>${p.sales.map((s,i)=>`<tr><td><time datetime="${s.date}">${date(s.date)}</time>${i===0?'<span class="new-tag">最新日</span>':s.date===latest.date?'<span class="new-tag">同日</span>':''}</td><td><span class="source-badge">${escapeHtml(s.source)}</span></td><td>${escapeHtml(s.type)}</td><td class="price">${money(s.price)}<small class="yen-price">${yen(s.price)}</small></td></tr>`).join('')}</tbody></table></div><div class="provenance">データの出典：${escapeHtml(p.provenance)}<br>収録範囲内の履歴です。同日取引の時間・順序、送料・税の内訳は確認できていません。</div></section>`;
+  renderHistoryInsights($('market-insights'),p,historyWindow,v=>historyWindow=v,yen,$('source').value);
   $('card-image')?.addEventListener('error',e=>{e.target.parentElement.innerHTML='<div class="no-image">画像を表示できません</div>';});
   const note=document.createElement('p');note.className='record-check';note.textContent='このPSAグレードの履歴確認：'+(p.checkedAt?formatAsOf(p.checkedAt)+'（日本時間）':'未確認')+(p.checkState==='error'?' / 直近の取得に失敗':p.checkState==='no_sales'?' / 現在の公開欄は履歴なし。保存済みの取引を表示中':'');$('detail').querySelector('.detail-head').append(note);
 }
@@ -94,16 +101,16 @@ function renderDetail(p){
 function clearFilters(){ kana='all';draftOnly=false;$('draft-only').checked=false;document.querySelectorAll('[data-kana]').forEach(b=>{b.classList.toggle('active',b.dataset.kana==='all');b.setAttribute('aria-pressed',String(b.dataset.kana==='all'));});$('search').value='';$('grade').value='all';for(const id of ['rarity','source','setCode','availability'])$(id).value='all';shownLimit=50;render();}
 const formatAsOf=value=>{const d=new Date(value);return Number.isNaN(d.valueOf())?'未確認':new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).format(d);};
 function showSyncState(){
-  $('sync-schedule').textContent='自動取得：'+syncConfig.scheduleLabel;
+  $('sync-schedule').textContent='取得設定：'+syncConfig.scheduleLabel+'（稼働状況は下記の記録）';
   const status=$('sync-state');status.className='';
   const last='データ更新 '+formatAsOf(dataset.asOf)+'（日本時間）';
   if(!remoteAvailable){status.textContent='最新データを確認できません / '+last;status.className='failed';}
   else if(!runStatusKnown){status.textContent=last+' / 実行状況は未確認';}
-  else if(latestRun&&latestRun.state==='running'){status.textContent='ALTから取得中 / '+last;status.className='running';}
-  else if(latestRun&&latestRun.state==='failed'){status.textContent='直近の取得に失敗 / '+last;status.className='failed';}
-  else if(latestRun&&latestRun.state==='partial'){status.textContent='一部の履歴を更新 / '+last;status.className='running';}
+  else if(latestRun&&latestRun.state==='running'){status.textContent='取得中と記録（現在の稼働は未確認） '+formatAsOf(latestRun.startedAt)+' / '+last;status.className='running';}
+  else if(latestRun&&latestRun.state==='failed'){status.textContent='直近の取得記録：失敗 '+formatAsOf(latestRun.completedAt||latestRun.startedAt)+' / '+last;status.className='failed';}
+  else if(latestRun&&latestRun.state==='partial'){status.textContent='直近の取得記録：一部取得 '+formatAsOf(latestRun.completedAt||latestRun.startedAt)+' / '+last;status.className='running';}
   else if(latestRun&&latestRun.state==='succeeded'&&Date.parse(dataset.asOf)<Date.parse(latestRun.dataAsOf)){status.textContent='取得完了・データ反映待ち / '+last;status.className='running';}
-  else{status.textContent=last+(latestRun?.state==='succeeded'?' / 更新完了':' / 定期更新を待機中');status.className=latestRun?.state==='succeeded'?'complete':'';}
+  else{status.textContent=last+(latestRun?.state==='succeeded'?' / 取得完了の記録 '+formatAsOf(latestRun.completedAt||latestRun.dataAsOf):' / 登録済みの取得結果');status.className=latestRun?.state==='succeeded'?'complete':'';}
 }
 async function checkRun(){
   try{const response=await fetch(syncConfig.statusUrl+'?v='+Math.floor(Date.now()/60000),{cache:'no-store',signal:AbortSignal.timeout(10000)});if(!response.ok)throw new Error('Status unavailable');const value=await response.json();if(!['scheduled','running','succeeded','failed','partial'].includes(value.state))throw new Error('Invalid status');latestRun=value;runStatusKnown=true;showSyncState();}catch{runStatusKnown=false;showSyncState();}
@@ -115,7 +122,7 @@ function showDataNotice(){
   $('notice').className='notice';
 }
 async function loadData({silent=false}={}){
-  const seq=++loadSequence;$('reload').disabled=true;
+  const seq=++loadSequence;$('reload').disabled=true;$('reload').setAttribute('aria-busy','true');
   try {
     await loadCatalog(true);
     const endpoint=new URL(syncConfig.dataUrl, location.href);endpoint.searchParams.set('v',String(Math.floor(Date.now()/60000)));
@@ -128,7 +135,7 @@ async function loadData({silent=false}={}){
     if(!silent)toast('取得済みの最新データを表示しました');
     await checkRun();
   }catch(error){if(seq!==loadSequence)return;remoteAvailable=false;$('notice').className='notice error';$('notice').textContent=dataset.products.length?'最新データを確認できません。保存済みの成約履歴を表示しています。':'データを読み込めませんでした。しばらくして再試行してください。';if(!dataset.products.length)render();showSyncState();}
-  finally{if(seq===loadSequence)$('reload').disabled=false;}
+  finally{if(seq===loadSequence){$('reload').disabled=false;$('reload').removeAttribute('aria-busy');}}
 }
 async function boot(){
   await loadCatalog(false);
@@ -152,7 +159,7 @@ $('export').addEventListener('click',()=>{const blob=new Blob([exportCsv(visible
 $('import-open').addEventListener('click',()=>{$('import-error').textContent='';$('import-file').value='';$('import-dialog').showModal();});
 $('import-file').addEventListener('change',async e=>{
   const file=e.target.files[0];if(!file)return;
-  try{if(file.size>20*1024*1024)throw new Error('ファイルは20MB以下にしてください。');const text=await file.text();const next=file.name.toLowerCase().endsWith('.csv')?datasetFromCsv(text):validateDataset(JSON.parse(text));loadSequence++;$('reload').disabled=false;dataset=next;imported=true;populateOptions();selectedId='';$('notice').className='notice';$('notice').textContent='この画面に読み込んだデータを表示しています。再読込すると共通データに戻ります。';render();$('import-dialog').close();toast(`${dataset.products.length}商品を読み込みました`);}catch(error){$('import-error').textContent=error.message;}
+  try{if(file.size>20*1024*1024)throw new Error('ファイルは20MB以下にしてください。');const text=await file.text();const next=file.name.toLowerCase().endsWith('.csv')?datasetFromCsv(text):validateDataset(JSON.parse(text));loadSequence++;$('reload').disabled=false;$('reload').removeAttribute('aria-busy');dataset=next;imported=true;populateOptions();selectedId='';$('notice').className='notice';$('notice').textContent='この画面に読み込んだデータを表示しています。再読込すると共通データに戻ります。';$('sync-state').className='';$('sync-state').textContent='取込データ（この画面のみ） / 更新日時 '+formatAsOf(dataset.asOf);render();$('import-dialog').close();toast(`${dataset.products.length}商品を読み込みました`);}catch(error){$('import-error').textContent=error.message;}
 });
 setInterval(()=>{if(!document.hidden&&!imported)loadData({silent:true});},5*60*1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!imported)loadData({silent:true});});
@@ -167,7 +174,7 @@ boot();
 
 function comparisonHtml(p,compact){
  const products=comparisonProducts;
- return '<div class="grade-comparison '+(compact?'compact':'')+'">'+gradeComparison(p,products,$('source').value).map(({grade,product,latest,recent})=>`<div class="grade-cell"><strong>PSA ${grade}</strong>${latest?`<ol class="recent-sales" aria-label="PSA ${grade} 直近の成約">${recent.map((sale,i)=>`<li class="${i===0?'latest-sale':''}"><span class="sale-meta"><time datetime="${escapeHtml(sale.date)}">${date(sale.date)}</time>${i===0?'<span class="latest-mark">最新</span>':''}</span><span class="grade-usd">${money(sale.price)}</span><span class="grade-yen">${yen(sale.price)}</span><small class="sale-source">${escapeHtml(sale.source)}</small></li>`).join('')}</ol>`:`<span class="grade-empty">${product?.sales.length?'該当取引なし':product?.checkState==='no_sales'?'公開履歴なし':'未確認'}</span>`}${compact?`<button type="button" class="grade-history" data-history-id="${escapeHtml(product?.id||'')}" aria-label="${escapeHtml(p.name)} PSA ${grade} の成約履歴を見る" ${product?'':'disabled'}>成約履歴を見る ↗</button><div class="quick-entry"><input aria-label="${escapeHtml(p.name)} PSA ${grade} 追加枚数" type="number" min="0" max="1000" step="1" value="0" inputmode="numeric"><button type="button" data-quick-add data-card="${escapeHtml(p.catalogId||'')}" data-grade="${grade}" disabled>＋追加</button></div>`:''}<small class="purchase-count" data-purchase-card="${escapeHtml(p.catalogId||'')}" data-purchase-grade="${grade}">${purchaseCount(p.catalogId,grade)===null?'共有枚数を確認中':`本日買取 ${purchaseCount(p.catalogId,grade)}枚${purchasePending(p.catalogId,grade)?'（保存中）':''}`}</small><small class="purchase-count" data-cumulative-card="${escapeHtml(p.catalogId||'')}" data-cumulative-grade="${grade}">${cumulativeLabel(p.catalogId,grade)}</small></div>`).join('')+'</div>';
+ return '<div class="grade-comparison '+(compact?'compact':'')+'">'+gradeComparison(p,products,$('source').value).map(({grade,product,latest,recent})=>`<div class="grade-cell"><strong>PSA ${grade}</strong>${latest?`<ol class="recent-sales" aria-label="PSA ${grade} 直近の成約">${recent.map((sale,i)=>`<li class="${i===0?'latest-sale':''}"><span class="sale-meta"><time datetime="${escapeHtml(sale.date)}">${date(sale.date)}</time>${i===0?'<span class="latest-mark" title="日付順。取引時刻・同日順は未確認">最新日</span>':sale.date===latest.date?'<span class="latest-mark" title="取引時刻・同日順は未確認">同日</span>':''}</span><span class="grade-usd">${money(sale.price)}</span><span class="grade-yen">${yen(sale.price)}</span><small class="sale-source">${escapeHtml(sale.source)}</small></li>`).join('')}</ol>`:`<span class="grade-empty">${product?.sales.length?'該当取引なし':product?.checkState==='no_sales'?'公開履歴なし':product?.checkState==='error'?'取得失敗':product?.checkState==='unavailable'?'グレード未照合':'未確認'}</span>`}${compact?`<button type="button" class="grade-history" data-history-id="${escapeHtml(product?.id||'')}" aria-label="${escapeHtml(p.name)} PSA ${grade} の成約履歴を見る" ${product?'':'disabled'}>成約履歴を見る ↗</button><div class="quick-entry"><input aria-label="${escapeHtml(p.name)} PSA ${grade} 追加枚数" type="number" min="0" max="1000" step="1" value="0" inputmode="numeric"><button type="button" data-quick-add data-card="${escapeHtml(p.catalogId||'')}" data-grade="${grade}" disabled>＋追加</button></div>`:''}<small class="purchase-count" data-purchase-card="${escapeHtml(p.catalogId||'')}" data-purchase-grade="${grade}">${purchaseCount(p.catalogId,grade)===null?'共有枚数を確認中':`本日買取 ${purchaseCount(p.catalogId,grade)}枚${purchasePending(p.catalogId,grade)?'（保存中）':''}`}</small><small class="purchase-count" data-cumulative-card="${escapeHtml(p.catalogId||'')}" data-cumulative-grade="${grade}">${cumulativeLabel(p.catalogId,grade)}</small></div>`).join('')+'</div>';
 }
 function showFx(){
  const rate=manualRate??fx?.rate;
